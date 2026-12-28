@@ -4342,6 +4342,15 @@
               "testimony"
             ],
             "status": "reported"
+          },
+          {
+            "person": "peretz",
+            "text": "פרץ דיווח שדודו אהרן נרצח באוקראינה באותו חודש שבו נרצח אביו סמואל.",
+            "sources": [
+              "uncle",
+              "testimony"
+            ],
+            "status": "reported"
           }
         ]
       },
@@ -4431,7 +4440,8 @@
         ],
         "status": "documented",
         "people": [
-          "samuel"
+          "samuel",
+          "amalia"
         ],
         "kind": "kin",
         "when": {
@@ -4444,12 +4454,22 @@
             ]
           }
         },
-        "text": "פרץ וטיבור היו בניו. פרץ תיאר אותו כסוחר. בכרטיס טיבור מופיעה המילה הגרמנית למסגר גם ליד שם האב. אין לנו הסבר להבדל.",
+        "text": "פרץ וטיבור ליטמן היו בניהם של סמואל ואמליה לבית נוימן.",
         "locations": [],
         "accounts": [
           {
             "person": "samuel",
             "text": "פרץ וטיבור היו בניו. פרץ תיאר אותו כסוחר. בכרטיס טיבור מופיעה המילה הגרמנית למסגר גם ליד שם האב. אין לנו הסבר להבדל.",
+            "sources": [
+              "testimony",
+              "td23",
+              "td17"
+            ],
+            "status": "documented"
+          },
+          {
+            "person": "amalia",
+            "text": "פרץ וטיבור הם בניה. בדף העד נכתב מאלי לבית נוימן. בכרטיס של טיבי ובמכתב בית המשפט נכתב אמליה לבית נוימן.",
             "sources": [
               "testimony",
               "td23",
@@ -4464,7 +4484,8 @@
         "published": true,
         "sources": [
           "testimony",
-          "memoir"
+          "memoir",
+          "uncle"
         ],
         "status": "reported",
         "people": [
@@ -4503,6 +4524,15 @@
               "memoir"
             ],
             "status": "reported"
+          },
+          {
+            "person": "peretz",
+            "text": "פרץ דיווח שאביו סמואל נרצח בוויניצה שבאוקראינה. באותו חודש נרצח גם דודו אהרן, לפי עדותו.",
+            "sources": [
+              "testimony",
+              "uncle"
+            ],
+            "status": "reported"
           }
         ]
       },
@@ -4539,44 +4569,6 @@
               "amaliaCard"
             ],
             "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev010",
-        "published": true,
-        "sources": [
-          "testimony",
-          "td23",
-          "td17"
-        ],
-        "status": "documented",
-        "people": [
-          "amalia"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "1926 ו־1930",
-          "normalized": {
-            "kind": "multiple",
-            "dates": [
-              "1926",
-              "1930"
-            ]
-          }
-        },
-        "text": "פרץ וטיבור הם בניה. בדף העד נכתב מאלי לבית נוימן. בכרטיס של טיבי ובמכתב בית המשפט נכתב אמליה לבית נוימן.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "amalia",
-            "text": "פרץ וטיבור הם בניה. בדף העד נכתב מאלי לבית נוימן. בכרטיס של טיבי ובמכתב בית המשפט נכתב אמליה לבית נוימן.",
-            "sources": [
-              "testimony",
-              "td23",
-              "td17"
-            ],
-            "status": "documented"
           }
         ]
       },
@@ -4668,73 +4660,6 @@
         ]
       },
       {
-        "id": "ev013",
-        "published": true,
-        "sources": [
-          "auntStory"
-        ],
-        "status": "reported",
-        "people": [
-          "amalia"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "מועד לא ידוע"
-        },
-        "text": "נכדתה עמליה, בתו של טיבי, נקראה על שמה.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "amalia",
-            "text": "נכדתה עמליה, בתו של טיבי, נקראה על שמה.",
-            "sources": [
-              "auntStory"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev014",
-        "published": true,
-        "sources": [
-          "memoir",
-          "interview",
-          "followup"
-        ],
-        "status": "reported",
-        "people": [
-          "peretz"
-        ],
-        "kind": "birth",
-        "when": {
-          "original": "1926",
-          "normalized": {
-            "kind": "on",
-            "date": "1926"
-          }
-        },
-        "text": "פרץ ליטמן, אחיו של טיבי ומחבר ״הנער ממונקץ״, נולד במונקץ׳. המשפחה זיהתה אותו עם הסופר מחיפה.",
-        "locations": [
-          {
-            "place": "mukachevo",
-            "role": "site"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "peretz",
-            "text": "פרץ ליטמן, אחיו של טיבי ומחבר ״הנער ממונקץ״, נולד במונקץ׳. המשפחה זיהתה אותו עם הסופר מחיפה.",
-            "sources": [
-              "memoir",
-              "interview",
-              "followup"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
         "id": "ev015",
         "published": true,
         "sources": [
@@ -4742,7 +4667,10 @@
           "peretzDOB",
           "pavelN",
           "pavelL",
-          "palCard"
+          "palCard",
+          "memoir",
+          "interview",
+          "followup"
         ],
         "status": "possible",
         "people": [
@@ -4756,12 +4684,17 @@
             "date": "1926-05-28"
           }
         },
-        "text": "זהו תאריך הלידה של פאול ליטמן ברשימת בוכנוואלד ושל פרץ ליטמן מחיפה בדיווח לבורסה. במפתח העיר פאבל נוימן ופאבל ליטמן מפנים לרישום 378. הזיהוי עם פאול חזק מאוד. את רישום הלידה המלא עדיין חסר לנו לבדוק.",
-        "locations": [],
+        "text": "פרץ ליטמן נולד במונקץ׳ ב־1926. בדיווח לבורסה נרשם 28 במאי כתאריך לידתו, וכך גם ברשימת בוכנוואלד לצד שמו של פאול ליטמן. במפתח העיר פאבל נוימן ופאבל ליטמן מפנים לרישום 378. הזיהוי של פאול עם פרץ מסתבר מאוד, אך רישום הלידה המלא טרם נבדק.",
+        "locations": [
+          {
+            "place": "mukachevo",
+            "role": "site"
+          }
+        ],
         "accounts": [
           {
             "person": "peretz",
-            "text": "זהו תאריך הלידה של פאול ליטמן ברשימת בוכנוואלד ושל פרץ ליטמן מחיפה בדיווח לבורסה. במפתח העיר פאבל נוימן ופאבל ליטמן מפנים לרישום 378. הזיהוי עם פאול חזק מאוד. את רישום הלידה המלא עדיין חסר לנו לבדוק.",
+            "text": "פרץ ליטמן נולד במונקץ׳ ב־1926. בדיווח לבורסה נרשם 28 במאי כתאריך לידתו, וכך גם ברשימת בוכנוואלד לצד שמו של פאול ליטמן. במפתח העיר פאבל נוימן ופאבל ליטמן מפנים לרישום 378. הזיהוי של פאול עם פרץ מסתבר מאוד, אך רישום הלידה המלא טרם נבדק.",
             "sources": [
               "td30",
               "peretzDOB",
@@ -4770,83 +4703,16 @@
               "palCard"
             ],
             "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev016",
-        "published": true,
-        "sources": [
-          "testimony",
-          "uncle"
-        ],
-        "status": "reported",
-        "people": [],
-        "kind": "death",
-        "when": {
-          "original": "יולי 1941",
-          "normalized": {
-            "kind": "on",
-            "date": "1941-07"
-          }
-        },
-        "text": "פרץ דיווח שאביו סמואל ודודו אהרן נרצחו באוקראינה.",
-        "locations": [
-          {
-            "place": "ua",
-            "role": "context"
-          }
-        ],
-        "accounts": [
+          },
           {
             "person": "peretz",
-            "text": "פרץ דיווח שאביו סמואל ודודו אהרן נרצחו באוקראינה.",
+            "text": "פרץ ליטמן, אחיו של טיבי ומחבר ״הנער ממונקץ״, נולד במונקץ׳. המשפחה זיהתה אותו עם הסופר מחיפה.",
             "sources": [
-              "testimony",
-              "uncle"
+              "memoir",
+              "interview",
+              "followup"
             ],
             "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev017",
-        "published": true,
-        "sources": [
-          "td30",
-          "td32",
-          "td33"
-        ],
-        "status": "possible",
-        "people": [
-          "peretz"
-        ],
-        "kind": "detention",
-        "when": {
-          "original": "10 בפברואר עד 5 באפריל 1945",
-          "normalized": {
-            "kind": "period",
-            "start": "1945-02-10",
-            "end": "1945-04-05"
-          }
-        },
-        "text": "פאול וטיבור מופיעים ברשימת הקליטה מגרוס־רוזן ובהמשך ברשימת החובשים בבוכנוואלד. אם פאול הוא פרץ, הרישומים מציבים את שני האחים באותו מחנה בשני המועדים.",
-        "locations": [
-          {
-            "place": "buchenwald",
-            "role": "site"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "peretz",
-            "text": "פאול וטיבור מופיעים ברשימת הקליטה מגרוס־רוזן ובהמשך ברשימת החובשים בבוכנוואלד. אם פאול הוא פרץ, הרישומים מציבים את שני האחים באותו מחנה בשני המועדים.",
-            "sources": [
-              "td30",
-              "td32",
-              "td33"
-            ],
-            "status": "possible"
           }
         ]
       },
@@ -5196,6 +5062,14 @@
               "td33"
             ],
             "status": "documented"
+          },
+          {
+            "person": "peretz",
+            "text": "פאול וטיבור מופיעים יחד ברשימת החובשים בבוכנוואלד. אם פאול הוא פרץ, שני האחים היו במחנה גם ב־5 באפריל 1945. אין ברשימה הוכחה שיצאו יחד.",
+            "sources": [
+              "td33"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -5570,6 +5444,30 @@
               "maliMiriam"
             ],
             "status": "reported"
+          },
+          {
+            "person": "elizabeth",
+            "text": "סימונה זכרה שאליזבת הייתה בת חמש כשאמה נפטרה. הגילים שזכרה לשתי האחיות אינם מתיישבים במלואם עם השנה שמסרה מלי.",
+            "sources": [
+              "older",
+              "severin",
+              "margaretDate",
+              "terBirth194",
+              "maliMiriam"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "margaret",
+            "text": "מלי כתבה שמרגרטה הייתה בת ארבע כשאמה נפטרה משפעת ב־1918. סימונה זכרה שהייתה בת שנתיים. תעודת הפטירה טרם נמצאה.",
+            "sources": [
+              "older",
+              "severin",
+              "margaretDate",
+              "terBirth194",
+              "maliMiriam"
+            ],
+            "status": "reported"
           }
         ]
       },
@@ -5621,11 +5519,15 @@
           "older",
           "margaretDate",
           "monaFrida",
-          "maliMiriam"
+          "maliMiriam",
+          "mar16",
+          "mar17",
+          "mar1918"
         ],
         "status": "reported",
         "people": [
-          "alexander"
+          "alexander",
+          "second"
         ],
         "kind": "marriage",
         "when": {
@@ -5635,12 +5537,12 @@
             "date": "1920"
           }
         },
-        "text": "מלי כתבה שב־1920 התחתן אביהן של האחיות בשנית עם פרידה, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
+        "text": "לפי מלי, אלכסנדר סולומון נישא בשנית ב־1920 לפרידה פרראו, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
         "locations": [],
         "accounts": [
           {
             "person": "alexander",
-            "text": "מלי כתבה שב־1920 התחתן אביהן של האחיות בשנית עם פרידה, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
+            "text": "לפי מלי, אלכסנדר סולומון נישא בשנית ב־1920 לפרידה פרראו, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
             "sources": [
               "severin",
               "older",
@@ -5649,6 +5551,29 @@
               "maliMiriam"
             ],
             "status": "reported"
+          },
+          {
+            "person": "second",
+            "text": "לפי מלי, אלכסנדר סולומון נישא בשנית ב־1920 לפרידה פרראו, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
+            "sources": [
+              "severin",
+              "monaFrida",
+              "maliMiriam"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "second",
+            "text": "החיפוש מיולי 1916 ואילך התבסס על זיכרון שלפיו מרגרטה הייתה בת שנתיים במות אמה. במפתחות החלקיים של טורנו סברין עד 1918 לא זוהה הזוג. מלי ציינה את 1920 כשנת הנישואים.",
+            "sources": [
+              "older",
+              "margaretDate",
+              "mar16",
+              "mar17",
+              "mar1918",
+              "maliMiriam"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -5685,82 +5610,6 @@
               "timber"
             ],
             "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev040",
-        "published": true,
-        "sources": [
-          "severin",
-          "monaFrida",
-          "maliMiriam"
-        ],
-        "status": "reported",
-        "people": [
-          "second"
-        ],
-        "kind": "marriage",
-        "when": {
-          "original": "1920 לפי מלי",
-          "normalized": {
-            "kind": "on",
-            "date": "1920"
-          }
-        },
-        "text": "מלי כתבה שב־1920 התחתן אביהן של האחיות בשנית עם פרידה, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "second",
-            "text": "מלי כתבה שב־1920 התחתן אביהן של האחיות בשנית עם פרידה, בת הרב של אורשובה. גם סימונה זכרה את פרידה. השנה 1914 הוזכרה בעבר כהשערה. טרם נמצאה תעודת נישואים המאשרת את השנה והמקום.",
-            "sources": [
-              "severin",
-              "monaFrida",
-              "maliMiriam"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev041",
-        "published": true,
-        "sources": [
-          "older",
-          "margaretDate",
-          "mar16",
-          "mar17",
-          "mar1918",
-          "maliMiriam"
-        ],
-        "status": "possible",
-        "people": [
-          "second"
-        ],
-        "kind": "marriage",
-        "when": {
-          "original": "מיולי 1916 ואילך",
-          "normalized": {
-            "kind": "since",
-            "date": "1916-07"
-          }
-        },
-        "text": "חלון החיפוש המוקדם הסתמך על זיכרון שלפיו מרגרטה הייתה בת שנתיים במות אמה. במפתחות החלקיים של טורנו סברין עד 1918 לא זוהה הזוג. מלי מציינת את 1920 כשנת הנישואים.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "second",
-            "text": "חלון החיפוש המוקדם הסתמך על זיכרון שלפיו מרגרטה הייתה בת שנתיים במות אמה. במפתחות החלקיים של טורנו סברין עד 1918 לא זוהה הזוג. מלי מציינת את 1920 כשנת הנישואים.",
-            "sources": [
-              "older",
-              "margaretDate",
-              "mar16",
-              "mar17",
-              "mar1918",
-              "maliMiriam"
-            ],
-            "status": "possible"
           }
         ]
       },
@@ -5917,17 +5766,19 @@
         "published": true,
         "sources": [
           "severin",
-          "older"
+          "older",
+          "monaFrida"
         ],
         "status": "reported",
         "people": [
-          "elizabeth"
+          "elizabeth",
+          "margaret"
         ],
         "kind": "move",
         "when": {
-          "original": "מועד לא ידוע"
+          "original": "בילדותן"
         },
-        "text": "אליזבת ואחותה עברו לטורנו סברין. בתה של אליזבת, ליה, היא בת דודתה של סימונה.",
+        "text": "האחיות אליזבת ומרגרטה עברו לטורנו סברין בילדותן. שנת המעבר אינה ידועה.",
         "locations": [
           {
             "place": "severin",
@@ -5941,6 +5792,16 @@
             "sources": [
               "severin",
               "older"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "margaret",
+            "text": "שתי האחיות עברו לטורנו סברין. אביהן עסק במסחר בעצים ולימים נישא לפרידה פרראו, לפי עדות סימונה.",
+            "sources": [
+              "severin",
+              "older",
+              "monaFrida"
             ],
             "status": "reported"
           }
@@ -6169,91 +6030,6 @@
         ]
       },
       {
-        "id": "ev051",
-        "published": true,
-        "sources": [
-          "older",
-          "severin",
-          "margaretDate",
-          "terBirth194",
-          "maliMiriam"
-        ],
-        "status": "reported",
-        "people": [],
-        "kind": "death",
-        "when": {
-          "original": "1918 לפי מלי",
-          "normalized": {
-            "kind": "on",
-            "date": "1918"
-          }
-        },
-        "text": "מלי כתבה שאמה של מרגרטה נפטרה משפעת ב־1918, כשמרגרטה הייתה בת ארבע. סימונה זכרה שאליזבת הייתה בת חמש ומרגרטה בת שנתיים. הגילים אינם מתיישבים במלואם. טרם נמצאה תעודת פטירה.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "elizabeth",
-            "text": "מלי כתבה שאמה של מרגרטה נפטרה משפעת ב־1918, כשמרגרטה הייתה בת ארבע. סימונה זכרה שאליזבת הייתה בת חמש ומרגרטה בת שנתיים. הגילים אינם מתיישבים במלואם. טרם נמצאה תעודת פטירה.",
-            "sources": [
-              "older",
-              "severin",
-              "margaretDate",
-              "terBirth194",
-              "maliMiriam"
-            ],
-            "status": "reported"
-          },
-          {
-            "person": "margaret",
-            "text": "מלי כתבה שאמה של מרגרטה נפטרה משפעת ב־1918, כשמרגרטה הייתה בת ארבע. סימונה זכרה שאליזבת הייתה בת חמש ומרגרטה בת שנתיים. הגילים אינם מתיישבים במלואם. טרם נמצאה תעודת פטירה.",
-            "sources": [
-              "older",
-              "severin",
-              "margaretDate",
-              "terBirth194",
-              "maliMiriam"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev052",
-        "published": true,
-        "sources": [
-          "severin",
-          "older",
-          "monaFrida"
-        ],
-        "status": "reported",
-        "people": [
-          "margaret"
-        ],
-        "kind": "move",
-        "when": {
-          "original": "בילדותה"
-        },
-        "text": "שתי האחיות עברו לטורנו סברין. אביהן עסק במסחר בעצים ולימים נישא לפרידה פרראו, לפי עדות סימונה.",
-        "locations": [
-          {
-            "place": "severin",
-            "role": "destination"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "margaret",
-            "text": "שתי האחיות עברו לטורנו סברין. אביהן עסק במסחר בעצים ולימים נישא לפרידה פרראו, לפי עדות סימונה.",
-            "sources": [
-              "severin",
-              "older",
-              "monaFrida"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
         "id": "ev053",
         "published": true,
         "sources": [
@@ -6327,48 +6103,6 @@
               "mon53",
               "mon54",
               "mon10"
-            ],
-            "status": "documented"
-          }
-        ]
-      },
-      {
-        "id": "ev055",
-        "published": true,
-        "sources": [
-          "migK",
-          "mon16",
-          "mon13",
-          "mon41"
-        ],
-        "status": "documented",
-        "people": [
-          "margaret"
-        ],
-        "kind": "travel",
-        "when": {
-          "original": "אוקטובר 1944",
-          "normalized": {
-            "kind": "on",
-            "date": "1944-10"
-          }
-        },
-        "text": "ז׳אן נסע לאיראן ומרגרטה נשארה בארץ עם בתם סימונה. הוא שב ב־24 באוגוסט 1945.",
-        "locations": [
-          {
-            "place": "iran",
-            "role": "context"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "margaret",
-            "text": "ז׳אן נסע לאיראן ומרגרטה נשארה בארץ עם בתם סימונה. הוא שב ב־24 באוגוסט 1945.",
-            "sources": [
-              "migK",
-              "mon16",
-              "mon13",
-              "mon41"
             ],
             "status": "documented"
           }
@@ -6530,16 +6264,36 @@
         ],
         "status": "reported",
         "people": [
-          "max"
+          "max",
+          "adolf",
+          "jean"
         ],
         "kind": "work",
         "when": {
-          "original": "מועד לא ידוע"
+          "original": "שנות העבודה בארץ"
         },
+        "roles": [
+          {
+            "person": "max",
+            "role": "עבודה בחיפה"
+          },
+          {
+            "person": "jean",
+            "role": "עבודה בתל אביב"
+          },
+          {
+            "person": "adolf",
+            "role": "מעסיק לפי עדות המשפחה"
+          }
+        ],
         "text": "לפי סימונה, מקס עבד בחיפה אצל בן דודו אדולף ואחיו הצעיר ז׳אן סאלי עבד בתל אביב. לחברת טריידרס אנד שיפרס היו משרדים בשתי הערים. העסקתו של מקס עדיין לא אומתה במסמך.",
         "locations": [
           {
             "place": "haifa",
+            "role": "site"
+          },
+          {
+            "place": "ta",
             "role": "site"
           }
         ],
@@ -6552,6 +6306,24 @@
               "claraFamily",
               "traders",
               "kom"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "adolf",
+            "text": "לפי סימונה, לאדולף הייתה חברת ספנות ואצלו עבדו בני דודיו, ז׳אן סאלי בתל אביב ומקס בחיפה.",
+            "sources": [
+              "claraFamily",
+              "branches"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "jean",
+            "text": "לפי סימונה, ז׳אן עבד בתל אביב ואחיו מקס בחיפה. שניהם עבדו אצל בן דודם אדולף בחברת ספנות.",
+            "sources": [
+              "claraFamily",
+              "branches"
             ],
             "status": "reported"
           }
@@ -6588,42 +6360,6 @@
               "turkey"
             ],
             "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev061",
-        "published": true,
-        "sources": [
-          "philippNotice"
-        ],
-        "status": "documented",
-        "people": [
-          "clara"
-        ],
-        "kind": "notice",
-        "when": {
-          "original": "17 בינואר 1951",
-          "normalized": {
-            "kind": "on",
-            "date": "1951-01-17"
-          }
-        },
-        "text": "במודעת האבל שנחתמה בחיפה נזכרת קלרה כרעייתו של פיליפ. אדולף נזכר כבנו ואירנה ככלתו.",
-        "locations": [
-          {
-            "place": "haifa",
-            "role": "record"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "clara",
-            "text": "במודעת האבל שנחתמה בחיפה נזכרת קלרה כרעייתו של פיליפ. אדולף נזכר כבנו ואירנה ככלתו.",
-            "sources": [
-              "philippNotice"
-            ],
-            "status": "documented"
           }
         ]
       },
@@ -6711,13 +6447,13 @@
         ],
         "kind": "notice",
         "when": {
-          "original": "ינואר 1951",
+          "original": "17 בינואר 1951",
           "normalized": {
             "kind": "on",
-            "date": "1951-01"
+            "date": "1951-01-17"
           }
         },
-        "text": "משפחתו הודיעה על פטירתו בגיל 80. במודעה נזכרים רעייתו קלרה, בנו אדולף, כלתו אירנה ואחיו וולף מאיסטנבול. המודעה נושאת את התאריך 17 בינואר ופורסמה ב־19 בינואר. יום הפטירה המדויק טרם אומת.",
+        "text": "במודעת האבל על פיליפ לוינזון, שנפטר בגיל 80, נזכרים רעייתו קלרה, בנו אדולף, כלתו אירנה ואחיו וולף מאיסטנבול. המודעה נחתמה בחיפה, נושאת את התאריך 17 בינואר 1951 ופורסמה ב־19 בינואר. יום הפטירה המדויק טרם אומת.",
         "locations": [
           {
             "place": "haifa",
@@ -6727,7 +6463,7 @@
         "accounts": [
           {
             "person": "philip",
-            "text": "משפחתו הודיעה על פטירתו בגיל 80. במודעה נזכרים רעייתו קלרה, בנו אדולף, כלתו אירנה ואחיו וולף מאיסטנבול. המודעה נושאת את התאריך 17 בינואר ופורסמה ב־19 בינואר. יום הפטירה המדויק טרם אומת.",
+            "text": "במודעת האבל על פיליפ לוינזון, שנפטר בגיל 80, נזכרים רעייתו קלרה, בנו אדולף, כלתו אירנה ואחיו וולף מאיסטנבול. המודעה נחתמה בחיפה, נושאת את התאריך 17 בינואר 1951 ופורסמה ב־19 בינואר. יום הפטירה המדויק טרם אומת.",
             "sources": [
               "philippNotice"
             ],
@@ -6759,6 +6495,14 @@
               "ireneGrave"
             ],
             "status": "possible"
+          },
+          {
+            "person": "clara",
+            "text": "במודעת האבל שנחתמה בחיפה נזכרת קלרה כרעייתו של פיליפ. אדולף נזכר כבנו ואירנה ככלתו.",
+            "sources": [
+              "philippNotice"
+            ],
+            "status": "documented"
           }
         ]
       },
@@ -6898,44 +6642,6 @@
               "boiEn"
             ],
             "status": "documented"
-          }
-        ]
-      },
-      {
-        "id": "ev068",
-        "published": true,
-        "sources": [
-          "claraFamily",
-          "branches"
-        ],
-        "status": "reported",
-        "people": [
-          "adolf"
-        ],
-        "kind": "business",
-        "when": {
-          "original": "שנות העבודה בארץ"
-        },
-        "text": "לפי סימונה, לאדולף הייתה חברת ספנות ואצלו עבדו בני דודיו, ז׳אן סאלי בתל אביב ומקס בחיפה.",
-        "locations": [
-          {
-            "place": "ta",
-            "role": "context"
-          },
-          {
-            "place": "haifa",
-            "role": "context"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "adolf",
-            "text": "לפי סימונה, לאדולף הייתה חברת ספנות ואצלו עבדו בני דודיו, ז׳אן סאלי בתל אביב ומקס בחיפה.",
-            "sources": [
-              "claraFamily",
-              "branches"
-            ],
-            "status": "reported"
           }
         ]
       },
@@ -7239,11 +6945,14 @@
         "sources": [
           "kahn",
           "pair",
-          "turkey"
+          "turkey",
+          "simaFamily"
         ],
         "status": "reported",
         "people": [
-          "jean"
+          "jean",
+          "maurice",
+          "paulina"
         ],
         "kind": "kin",
         "when": {
@@ -7259,6 +6968,27 @@
               "kahn",
               "pair",
               "turkey"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "maurice",
+            "text": "סימונה זיהתה את מאוריצ׳יו ופאולינה כהוריו של אביה ז׳אן סאלי, אחיו הצעיר של מקס.",
+            "sources": [
+              "pair",
+              "turkey",
+              "kahn"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "paulina",
+            "text": "סימונה זיהתה את פאולינה כסבתה מצד אביה, אמם של מקס וז׳אן סאלי קאהן.",
+            "sources": [
+              "pair",
+              "turkey",
+              "kahn",
+              "simaFamily"
             ],
             "status": "reported"
           }
@@ -7389,40 +7119,6 @@
               "mon2"
             ],
             "status": "documented"
-          }
-        ]
-      },
-      {
-        "id": "ev081",
-        "published": true,
-        "sources": [
-          "claraFamily",
-          "branches"
-        ],
-        "status": "reported",
-        "people": [
-          "jean"
-        ],
-        "kind": "work",
-        "when": {
-          "original": "שנות העבודה בארץ"
-        },
-        "text": "לפי סימונה, ז׳אן עבד בתל אביב ואחיו מקס בחיפה. שניהם עבדו אצל בן דודם אדולף בחברת ספנות.",
-        "locations": [
-          {
-            "place": "ta",
-            "role": "site"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "jean",
-            "text": "לפי סימונה, ז׳אן עבד בתל אביב ואחיו מקס בחיפה. שניהם עבדו אצל בן דודם אדולף בחברת ספנות.",
-            "sources": [
-              "claraFamily",
-              "branches"
-            ],
-            "status": "reported"
           }
         ]
       },
@@ -7610,7 +7306,8 @@
         "sources": [
           "migK",
           "mon16",
-          "mon13"
+          "mon13",
+          "mon41"
         ],
         "status": "documented",
         "people": [
@@ -7639,6 +7336,17 @@
               "migK",
               "mon16",
               "mon13"
+            ],
+            "status": "documented"
+          },
+          {
+            "person": "margaret",
+            "text": "ז׳אן נסע לאיראן ומרגרטה נשארה בארץ עם בתם סימונה. הוא שב ב־24 באוגוסט 1945.",
+            "sources": [
+              "migK",
+              "mon16",
+              "mon13",
+              "mon41"
             ],
             "status": "documented"
           }
@@ -8187,37 +7895,6 @@
         ]
       },
       {
-        "id": "ev100",
-        "published": true,
-        "sources": [
-          "pair",
-          "turkey",
-          "kahn"
-        ],
-        "status": "reported",
-        "people": [
-          "maurice"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "מועד לא ידוע"
-        },
-        "text": "סימונה זיהתה את מאוריצ׳יו ופאולינה כהוריו של אביה ז׳אן סאלי, אחיו הצעיר של מקס.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "maurice",
-            "text": "סימונה זיהתה את מאוריצ׳יו ופאולינה כהוריו של אביה ז׳אן סאלי, אחיו הצעיר של מקס.",
-            "sources": [
-              "pair",
-              "turkey",
-              "kahn"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
         "id": "ev101",
         "published": true,
         "sources": [
@@ -8333,39 +8010,6 @@
             "sources": [
               "turkey",
               "claraFamily"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev104",
-        "published": true,
-        "sources": [
-          "pair",
-          "turkey",
-          "kahn",
-          "simaFamily"
-        ],
-        "status": "reported",
-        "people": [
-          "paulina"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "מועד לא ידוע"
-        },
-        "text": "סימונה זיהתה את פאולינה כסבתה מצד אביה, אמם של מקס וז׳אן סאלי קאהן.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "paulina",
-            "text": "סימונה זיהתה את פאולינה כסבתה מצד אביה, אמם של מקס וז׳אן סאלי קאהן.",
-            "sources": [
-              "pair",
-              "turkey",
-              "kahn",
-              "simaFamily"
             ],
             "status": "reported"
           }
@@ -8761,7 +8405,9 @@
         "id": "ev114",
         "published": true,
         "sources": [
-          "dadChat"
+          "dadChat",
+          "sokolka",
+          "sokoly"
         ],
         "status": "reported",
         "people": [
@@ -8775,46 +8421,12 @@
             "date": "1925"
           }
         },
-        "text": "קובי זוכר שחיה נולדה במקום ששמו נשמע כמו ״סקולה״, כנראה באזור ביאליסטוק. שם נעוריה אינו ידוע.",
+        "text": "קובי זוכר שחיה נולדה במקום ששמו נשמע כמו ״סקולה״, כנראה באזור ביאליסטוק. שם נעוריה אינו ידוע. ייתכן שמדובר בסוקולקה או בסוקולי שבפולין. מקום הלידה טרם אומת.",
         "locations": [
           {
             "place": "bialystok",
             "role": "possible"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "chaya",
-            "text": "קובי זוכר שחיה נולדה במקום ששמו נשמע כמו ״סקולה״, כנראה באזור ביאליסטוק. שם נעוריה אינו ידוע.",
-            "sources": [
-              "dadChat"
-            ],
-            "status": "reported"
-          }
-        ]
-      },
-      {
-        "id": "ev115",
-        "published": true,
-        "sources": [
-          "dadChat",
-          "sokolka",
-          "sokoly"
-        ],
-        "status": "possible",
-        "people": [
-          "chaya"
-        ],
-        "kind": "origin",
-        "when": {
-          "original": "לפני 1925",
-          "normalized": {
-            "kind": "before",
-            "date": "1925"
-          }
-        },
-        "text": "שתי אפשרויות לשם היישוב הן סוקולקה וסוקולי שבפולין. אף אחת מהן עדיין לא נקשרה לחיה במסמך אישי.",
-        "locations": [
+          },
           {
             "place": "sokolka",
             "role": "possible"
@@ -8825,6 +8437,14 @@
           }
         ],
         "accounts": [
+          {
+            "person": "chaya",
+            "text": "קובי זוכר שחיה נולדה במקום ששמו נשמע כמו ״סקולה״, כנראה באזור ביאליסטוק. שם נעוריה אינו ידוע. ייתכן שמדובר בסוקולקה או בסוקולי שבפולין. מקום הלידה טרם אומת.",
+            "sources": [
+              "dadChat"
+            ],
+            "status": "reported"
+          },
           {
             "person": "chaya",
             "text": "שתי אפשרויות לשם היישוב הן סוקולקה וסוקולי שבפולין. אף אחת מהן עדיין לא נקשרה לחיה במסמך אישי.",
@@ -9032,42 +8652,6 @@
         "id": "ev121",
         "published": true,
         "sources": [
-          "pol1947"
-        ],
-        "status": "possible",
-        "people": [
-          "yeshayahu"
-        ],
-        "kind": "claim",
-        "when": {
-          "original": "1947 · שנת קטלוג התיק",
-          "normalized": {
-            "kind": "on",
-            "date": "1947"
-          }
-        },
-        "text": "בתיק מ־2485/1 מופיע ישעיהו גולדברג, בן 48 מרחוב המלך ג׳ורג׳ בתל אביב. הוא תבע מפולין פיצוי על רכוש בפבריצ׳נה 24/32 בביאליסטוק, כולל שני בתי בורסקאות, ציוד ותכולת דירה. הוא דיווח על הלאמה וביזה. חיה ובנם אינם מזוהים בטפסים שקראנו.",
-        "locations": [
-          {
-            "place": "bialystok",
-            "role": "context"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "yeshayahu",
-            "text": "בתיק מ־2485/1 מופיע ישעיהו גולדברג, בן 48 מרחוב המלך ג׳ורג׳ בתל אביב. הוא תבע מפולין פיצוי על רכוש בפבריצ׳נה 24/32 בביאליסטוק, כולל שני בתי בורסקאות, ציוד ותכולת דירה. הוא דיווח על הלאמה וביזה. חיה ובנם אינם מזוהים בטפסים שקראנו.",
-            "sources": [
-              "pol1947"
-            ],
-            "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev122",
-        "published": true,
-        "sources": [
           "pol1947",
           "palmach",
           "plComp",
@@ -9085,7 +8669,7 @@
             "date": "1947"
           }
         },
-        "text": "התובע רשום כבעלים משותף וכמייצג עיזבון. בין בעלי הזכויות מופיע יצחק, ונזכרים יורשי חיים טוביה גולדברג. המוריש כבר נפטר אז, בעוד טוביה שלנו היה בחיים. הקרבה בין האנשים ותוצאת התביעה טרם התבררו.",
+        "text": "בתיק מ־2485/1 מופיע ישעיהו גולדברג, בן 48 מרחוב המלך ג׳ורג׳ בתל אביב. הוא תבע מפולין פיצוי על רכוש בפבריצ׳נה 24/32 בביאליסטוק, כולל שני בתי בורסקאות, ציוד ותכולת דירה. הוא דיווח על הלאמה וביזה. חיה ובנם אינם מזוהים בטפסים שקראנו. התובע רשום כבעלים משותף וכמייצג עיזבון. בין בעלי הזכויות מופיע יצחק, ונזכרים יורשי חיים טוביה גולדברג. המוריש כבר נפטר אז, בעוד טוביה שלנו היה בחיים. הקרבה בין האנשים ותוצאת התביעה טרם התבררו.",
         "locations": [
           {
             "place": "bialystok",
@@ -9095,7 +8679,7 @@
         "accounts": [
           {
             "person": "yeshayahu",
-            "text": "התובע רשום כבעלים משותף וכמייצג עיזבון. בין בעלי הזכויות מופיע יצחק, ונזכרים יורשי חיים טוביה גולדברג. המוריש כבר נפטר אז, בעוד טוביה שלנו היה בחיים. הקרבה בין האנשים ותוצאת התביעה טרם התבררו.",
+            "text": "בתיק מ־2485/1 מופיע ישעיהו גולדברג, בן 48 מרחוב המלך ג׳ורג׳ בתל אביב. הוא תבע מפולין פיצוי על רכוש בפבריצ׳נה 24/32 בביאליסטוק, כולל שני בתי בורסקאות, ציוד ותכולת דירה. הוא דיווח על הלאמה וביזה. חיה ובנם אינם מזוהים בטפסים שקראנו. התובע רשום כבעלים משותף וכמייצג עיזבון. בין בעלי הזכויות מופיע יצחק, ונזכרים יורשי חיים טוביה גולדברג. המוריש כבר נפטר אז, בעוד טוביה שלנו היה בחיים. הקרבה בין האנשים ותוצאת התביעה טרם התבררו.",
             "sources": [
               "pol1947",
               "palmach",
@@ -9600,18 +9184,27 @@
         ],
         "status": "reported",
         "people": [
-          "auntAmalia"
+          "auntAmalia",
+          "amalia"
         ],
         "kind": "kin",
         "when": {
           "original": "מועד לא ידוע"
         },
-        "text": "בתו של שרגא ואחותה של אמא. נקראה על שם סבתה אמליה נוימן.",
+        "text": "עמליה, בתו של שרגא, נקראה על שם סבתה אמליה ליטמן לבית נוימן.",
         "locations": [],
         "accounts": [
           {
             "person": "auntAmalia",
             "text": "בתו של שרגא ואחותה של אמא. נקראה על שם סבתה אמליה נוימן.",
+            "sources": [
+              "auntStory"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "amalia",
+            "text": "נכדתה עמליה, בתו של טיבי, נקראה על שמה.",
             "sources": [
               "auntStory"
             ],
@@ -10013,11 +9606,13 @@
         "id": "ev147",
         "published": true,
         "sources": [
-          "dadKarp"
+          "dadKarp",
+          "miriamNotice"
         ],
         "status": "reported",
         "people": [
-          "meir"
+          "meir",
+          "rivka"
         ],
         "kind": "kin",
         "when": {
@@ -10031,6 +9626,15 @@
             "text": "לפי קובי, מאיר היה אחיה של רבקה הינדה, אמה של מרים, ולכן גיסו של צדוק. שמות ההורים של מאיר ורבקה טרם נמצאו.",
             "sources": [
               "dadKarp"
+            ],
+            "status": "reported"
+          },
+          {
+            "person": "rivka",
+            "text": "קובי זיהה את מאיר קרפ כאחיה של רבקה. במודעת האבל על מרים נזכר מאיר כדודה. מכאן ההשערה שקרפ היה גם שם נעוריה של רבקה.",
+            "sources": [
+              "dadKarp",
+              "miriamNotice"
             ],
             "status": "reported"
           }
@@ -10653,46 +10257,6 @@
         ]
       },
       {
-        "id": "ev164",
-        "published": true,
-        "sources": [
-          "felixM",
-          "juliusB",
-          "rosaM",
-          "josephBirth",
-          "josephD"
-        ],
-        "status": "possible",
-        "people": [
-          "david"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "1870–1884",
-          "normalized": {
-            "kind": "between",
-            "start": "1870",
-            "end": "1884"
-          }
-        },
-        "text": "ייתכן שדוד הוא האב המוזכר ברישומי פליקס מפרוידנבורג ויוליוס, רוזה ויוסף מאטלברוק. בתעודת הפטירה של יוסף בן השנה מופיעה חתימתו של דוד, סוחר סוסים.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "david",
-            "text": "ייתכן שדוד הוא האב המוזכר ברישומי פליקס מפרוידנבורג ויוליוס, רוזה ויוסף מאטלברוק. בתעודת הפטירה של יוסף בן השנה מופיעה חתימתו של דוד, סוחר סוסים.",
-            "sources": [
-              "felixM",
-              "juliusB",
-              "rosaM",
-              "josephBirth",
-              "josephD"
-            ],
-            "status": "possible"
-          }
-        ]
-      },
-      {
         "id": "ev165",
         "published": true,
         "sources": [
@@ -10725,81 +10289,6 @@
             "sources": [
               "moritzBirth",
               "wedding"
-            ],
-            "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev166",
-        "published": true,
-        "sources": [
-          "estherDeath",
-          "moritzBirth"
-        ],
-        "status": "possible",
-        "people": [],
-        "kind": "death",
-        "when": {
-          "original": "יולי 1900",
-          "normalized": {
-            "kind": "on",
-            "date": "1900-07"
-          }
-        },
-        "text": "בתעודת הפטירה של אסתר באטלברוק בעלה דוד מתואר כקצב בן 60. ברישומי הלידה הוא מתואר כסוחר סוסים. זהות המשפחה עוד בבדיקה.",
-        "locations": [
-          {
-            "place": "ettelbruck",
-            "role": "context"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "david",
-            "text": "בתעודת הפטירה של אסתר באטלברוק בעלה דוד מתואר כקצב בן 60. ברישומי הלידה הוא מתואר כסוחר סוסים. זהות המשפחה עוד בבדיקה.",
-            "sources": [
-              "estherDeath",
-              "moritzBirth"
-            ],
-            "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev167",
-        "published": true,
-        "sources": [
-          "rosaM",
-          "felixM",
-          "moritzBirth"
-        ],
-        "status": "possible",
-        "people": [],
-        "kind": "marriage",
-        "when": {
-          "original": "1909–1910",
-          "normalized": {
-            "kind": "between",
-            "start": "1909",
-            "end": "1910"
-          }
-        },
-        "text": "דוד קאהן חתם באטלברוק על תעודות הנישואים של ילדיו רוזה ופליקס. קרבתם למאוריצ׳יו מסתברת משמות ההורים, מהמקום ומהחתימה, אך הוא אינו מוזכר בשמו.",
-        "locations": [
-          {
-            "place": "ettelbruck",
-            "role": "site"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "david",
-            "text": "דוד קאהן חתם באטלברוק על תעודות הנישואים של ילדיו רוזה ופליקס. קרבתם למאוריצ׳יו מסתברת משמות ההורים, מהמקום ומהחתימה, אך הוא אינו מוזכר בשמו.",
-            "sources": [
-              "rosaM",
-              "felixM",
-              "moritzBirth"
             ],
             "status": "possible"
           }
@@ -10862,7 +10351,8 @@
         ],
         "status": "possible",
         "people": [
-          "estera"
+          "estera",
+          "david"
         ],
         "kind": "kin",
         "when": {
@@ -10888,6 +10378,18 @@
               "moritzBirth"
             ],
             "status": "possible"
+          },
+          {
+            "person": "david",
+            "text": "ייתכן שדוד הוא האב המוזכר ברישומי פליקס מפרוידנבורג ויוליוס, רוזה ויוסף מאטלברוק. בתעודת הפטירה של יוסף בן השנה מופיעה חתימתו של דוד, סוחר סוסים.",
+            "sources": [
+              "felixM",
+              "juliusB",
+              "rosaM",
+              "josephBirth",
+              "josephD"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -10897,7 +10399,10 @@
         "sources": [
           "estherDeath",
           "wedding",
-          "rosaM"
+          "rosaM",
+          "moritzBirth",
+          "juliusB",
+          "felixM"
         ],
         "status": "possible",
         "people": [
@@ -10911,7 +10416,7 @@
             "date": "1900-07-13"
           }
         },
-        "text": "אסתר לבית Cahen, ילידת גרוסבוס, נפטרה באטלברוק בגיל 59. בנה איזידור דיווח על פטירתה. בעלה דוד נרשם כקצב. זהו זיהוי אפשרי של אם מאוריצ׳יו.",
+        "text": "אסתר לבית Cahen, ילידת גרוסבוס, נפטרה באטלברוק בגיל 59. בנה איזידור דיווח על פטירתה ובעלה דוד נרשם כקצב. גם בתעודות הנישואים של רוזה ופליקס נרשם תאריך הפטירה 13 ביולי 1900. עדיין לא ברור אם זו אמו של מאוריצ׳יו.",
         "locations": [
           {
             "place": "ettelbruck",
@@ -10921,10 +10426,12 @@
         "accounts": [
           {
             "person": "estera",
-            "text": "אסתר לבית Cahen, ילידת גרוסבוס, נפטרה באטלברוק בגיל 59. בנה איזידור דיווח על פטירתה. בעלה דוד נרשם כקצב. זהו זיהוי אפשרי של אם מאוריצ׳יו.",
+            "text": "אסתר לבית Cahen, ילידת גרוסבוס, נפטרה באטלברוק בגיל 59. בנה איזידור דיווח על פטירתה ובעלה דוד נרשם כקצב. גם בתעודות הנישואים של רוזה ופליקס נרשם תאריך הפטירה 13 ביולי 1900. עדיין לא ברור אם זו אמו של מאוריצ׳יו.",
             "sources": [
               "estherDeath",
-              "wedding"
+              "wedding",
+              "rosaM",
+              "felixM"
             ],
             "status": "possible"
           },
@@ -10936,43 +10443,23 @@
               "rosaM"
             ],
             "status": "documented"
-          }
-        ]
-      },
-      {
-        "id": "ev171",
-        "published": true,
-        "sources": [
-          "rosaM",
-          "felixM",
-          "estherDeath"
-        ],
-        "status": "possible",
-        "people": [],
-        "kind": "marriage",
-        "when": {
-          "original": "1909–1910",
-          "normalized": {
-            "kind": "between",
-            "start": "1909",
-            "end": "1910"
-          }
-        },
-        "text": "תעודות הנישואים של רוזה ופליקס מזהות את אמם כאסתר לבית Cahen שנפטרה ב־13 ביולי 1900. התאריך מתאים בדיוק לתעודת הפטירה. הקשר למאוריצ׳יו עדיין בבדיקה.",
-        "locations": [
+          },
           {
-            "place": "ettelbruck",
-            "role": "record"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "estera",
-            "text": "תעודות הנישואים של רוזה ופליקס מזהות את אמם כאסתר לבית Cahen שנפטרה ב־13 ביולי 1900. התאריך מתאים בדיוק לתעודת הפטירה. הקשר למאוריצ׳יו עדיין בבדיקה.",
+            "person": "david",
+            "text": "בתעודת הפטירה של אסתר באטלברוק בעלה דוד מתואר כקצב בן 60. ברישומי הלידה הוא מתואר כסוחר סוסים. זהות המשפחה עוד בבדיקה.",
             "sources": [
-              "rosaM",
-              "felixM",
-              "estherDeath"
+              "estherDeath",
+              "moritzBirth"
+            ],
+            "status": "possible"
+          },
+          {
+            "person": "julius",
+            "text": "אסתר קאהן שהתגוררה באותו רחוב נפטרה באטלברוק. ייתכן שהייתה אמו של יוליוס. גם הקשר למוריץ טעון אימות.",
+            "sources": [
+              "estherDeath",
+              "juliusB",
+              "moritzBirth"
             ],
             "status": "possible"
           }
@@ -11092,35 +10579,6 @@
               "rivkaNotice"
             ],
             "status": "possible"
-          }
-        ]
-      },
-      {
-        "id": "ev175",
-        "published": true,
-        "sources": [
-          "dadKarp",
-          "miriamNotice"
-        ],
-        "status": "reported",
-        "people": [
-          "rivka"
-        ],
-        "kind": "kin",
-        "when": {
-          "original": "מועד לא ידוע"
-        },
-        "text": "קובי זיהה את מאיר קרפ כאחיה של רבקה. במודעת האבל על מרים נזכר מאיר כדודה. מכאן ההשערה שקרפ היה גם שם נעוריה של רבקה.",
-        "locations": [],
-        "accounts": [
-          {
-            "person": "rivka",
-            "text": "קובי זיהה את מאיר קרפ כאחיה של רבקה. במודעת האבל על מרים נזכר מאיר כדודה. מכאן ההשערה שקרפ היה גם שם נעוריה של רבקה.",
-            "sources": [
-              "dadKarp",
-              "miriamNotice"
-            ],
-            "status": "reported"
           }
         ]
       },
@@ -11275,7 +10733,8 @@
         "published": true,
         "sources": [
           "felixM",
-          "estherDeath"
+          "estherDeath",
+          "moritzBirth"
         ],
         "status": "documented",
         "people": [
@@ -11289,7 +10748,7 @@
             "date": "1910-03-09"
           }
         },
-        "text": "נישא לאליזה יוזף באטלברוק. אביו דוד חתם, ארתור קאהן נרשם כבן דודו ותאריך פטירת אמו תואם לתעודה משנת 1900. הקשר למאוריצ׳יו עדיין בבדיקה.",
+        "text": "פליקס קאהן נישא לאליזה יוזף באטלברוק. אביו דוד חתם וארתור קאהן נרשם כבן דודו. בתעודה נכתב שאמו אסתר לבית Cahen נפטרה ב־13 ביולי 1900. הקשר למאוריצ׳יו עדיין בבדיקה.",
         "locations": [
           {
             "place": "ettelbruck",
@@ -11299,12 +10758,21 @@
         "accounts": [
           {
             "person": "felix",
-            "text": "נישא לאליזה יוזף באטלברוק. אביו דוד חתם, ארתור קאהן נרשם כבן דודו ותאריך פטירת אמו תואם לתעודה משנת 1900. הקשר למאוריצ׳יו עדיין בבדיקה.",
+            "text": "פליקס קאהן נישא לאליזה יוזף באטלברוק. אביו דוד חתם וארתור קאהן נרשם כבן דודו. בתעודה נכתב שאמו אסתר לבית Cahen נפטרה ב־13 ביולי 1900. הקשר למאוריצ׳יו עדיין בבדיקה.",
             "sources": [
               "felixM",
               "estherDeath"
             ],
             "status": "documented"
+          },
+          {
+            "person": "david",
+            "text": "דוד קאהן חתם כאביו של פליקס בתעודת הנישואים. מאוריצ׳יו אינו נזכר בתעודה. השמות, המקום והחתימה תומכים בזיהוי המשפחה, שעדיין טעון אימות.",
+            "sources": [
+              "felixM",
+              "moritzBirth"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -11341,44 +10809,6 @@
               "juliusB"
             ],
             "status": "documented"
-          }
-        ]
-      },
-      {
-        "id": "ev182",
-        "published": true,
-        "sources": [
-          "estherDeath",
-          "juliusB",
-          "moritzBirth"
-        ],
-        "status": "possible",
-        "people": [],
-        "kind": "death",
-        "when": {
-          "original": "יולי 1900",
-          "normalized": {
-            "kind": "on",
-            "date": "1900-07"
-          }
-        },
-        "text": "אסתר קאהן שהתגוררה באותו רחוב נפטרה באטלברוק. ייתכן שהייתה אמו של יוליוס. גם הקשר למוריץ טעון אימות.",
-        "locations": [
-          {
-            "place": "ettelbruck",
-            "role": "context"
-          }
-        ],
-        "accounts": [
-          {
-            "person": "julius",
-            "text": "אסתר קאהן שהתגוררה באותו רחוב נפטרה באטלברוק. ייתכן שהייתה אמו של יוליוס. גם הקשר למוריץ טעון אימות.",
-            "sources": [
-              "estherDeath",
-              "juliusB",
-              "moritzBirth"
-            ],
-            "status": "possible"
           }
         ]
       },
@@ -11426,7 +10856,9 @@
         "sources": [
           "rosaM",
           "felixM",
-          "saarJakob"
+          "saarJakob",
+          "moritzBirth",
+          "estherDeath"
         ],
         "status": "documented",
         "people": [
@@ -11442,7 +10874,21 @@
             "date": "1909-12-28"
           }
         },
-        "text": "פליקס העיד בחתונת רוזה באטלברוק ונרשם במפורש כאחיה.",
+        "roles": [
+          {
+            "person": "rosa",
+            "role": "כלה"
+          },
+          {
+            "person": "jakobEichner",
+            "role": "חתן"
+          },
+          {
+            "person": "felix",
+            "role": "עד"
+          }
+        ],
+        "text": "רוזה קאהן ויעקב אייכנר נישאו באטלברוק. דוד חתם כאבי הכלה ופליקס, אחיה, שימש עד. בתעודה 24 נרשם שאמה של רוזה, אסתר לבית Cahen, נפטרה ב־13 ביולי 1900.",
         "locations": [
           {
             "place": "ettelbruck",
@@ -11463,7 +10909,8 @@
             "text": "נישאה ליעקב אייכנר באטלברוק. אביה דוד חתם. פליקס נרשם כאח הכלה וארתור קאהן כבן דוד. חתימתה נראית כ־Rosalie Kahn. הקשר למאוריצ׳יו עדיין בבדיקה.",
             "sources": [
               "rosaM",
-              "felixM"
+              "felixM",
+              "estherDeath"
             ],
             "status": "documented"
           },
@@ -11475,6 +10922,15 @@
               "saarJakob"
             ],
             "status": "documented"
+          },
+          {
+            "person": "david",
+            "text": "דוד קאהן חתם על תעודת הנישואים של בתו רוזה. השמות, המקום והחתימה תומכים בקשר אפשרי למאוריצ׳יו, ששמו אינו מופיע בתעודה.",
+            "sources": [
+              "rosaM",
+              "moritzBirth"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -12161,6 +11617,15 @@
               "td32"
             ],
             "status": "documented"
+          },
+          {
+            "person": "peretz",
+            "text": "ברשימת המגיעים מגרוס־רוזן לבוכנוואלד מופיע פאול ליטמן לצד טיבור. אם פאול הוא פרץ, שני האחים הגיעו יחד ב־10 בפברואר 1945.",
+            "sources": [
+              "td30",
+              "td32"
+            ],
+            "status": "possible"
           }
         ]
       },
@@ -14024,7 +13489,6 @@
           "auntAmalia"
         ],
         "events": [
-          "ev017",
           "littmann-transport"
         ],
         "kind": "document"
@@ -16521,9 +15985,7 @@
         "events": [
           "ev036",
           "ev038",
-          "ev040",
           "ev050",
-          "ev051",
           "sisters-orsova"
         ],
         "kind": "document"
@@ -16620,7 +16082,6 @@
           "irene"
         ],
         "events": [
-          "ev061",
           "ev064"
         ],
         "kind": "document"
@@ -19227,13 +18688,11 @@
           "events": [
             "ev059",
             "ev067",
-            "ev068",
             "ev069",
             "ev071",
             "ev072",
             "ev073",
             "ev075",
-            "ev081",
             "ev082",
             "ev083"
           ],
