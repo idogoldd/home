@@ -41,6 +41,21 @@
         "summary": "בת זוגו של יוסף לוי ואמה האפשרית של ברנדל לפי הרשימה. בלוך מציין שנת לידה משוערת בלבד, ללא שם משפחה."
       },
       {
+        "id": "adelheidMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "name": "אדלהייד מאייר",
+        "aliases": [
+          "Adelheid Asthuli Mayer"
+        ],
+        "born": "1889",
+        "life": "unknown",
+        "summary": "במחקר על משפחת מאייר מופיעה כאחותם הצעירה של פלורנטינה וזיגמונד, בתם של ז׳נט ויעקב."
+      },
+      {
         "id": "adolf",
         "published": true,
         "sources": [
@@ -114,7 +129,9 @@
           "older",
           "satuHistory",
           "satuBirths",
-          "timber"
+          "timber",
+          "satmar-copies",
+          "satuDistrict"
         ],
         "name": "אלכסנדר סולומון",
         "names": [
@@ -237,7 +254,8 @@
         "id": "apollonia",
         "published": true,
         "sources": [
-          "bloch-marx"
+          "bloch-marx",
+          "grosbous-union-1876"
         ],
         "status": "possible",
         "name": "אפולוניה מאייר",
@@ -248,7 +266,7 @@
           }
         ],
         "life": "deceased",
-        "summary": "לפי רשימת בלוך, אפולוניה מאייר וישראל קאהן נישאו. פרטי הנישואים טרם אומתו."
+        "summary": "ישראל קאהן ואפולוניה מאייר נישאו בגרוסבוס ב־22 ביוני 1876. הקשר המשפחתי לאסתר אשת דוד טעון אימות."
       },
       {
         "id": "arnold",
@@ -269,6 +287,24 @@
         "died": "1941",
         "life": "deceased",
         "summary": "פרץ זיהה את אהרן כדודו מצד אביו. בדף העד מופיעים האב יצחק ואשתו של אהרן, הלן שפיגל. במפתח של מונקץ׳ נמצא Littman Arnold, מס׳ 664 לשנת 1906. אין במפתח שמות הורים, ולכן זהו זיהוי אפשרי בלבד."
+      },
+      {
+        "id": "arthurCahen",
+        "published": true,
+        "sources": [
+          "bloch-marx",
+          "mayer-kann",
+          "rosaM",
+          "felixM",
+          "ett-arthur"
+        ],
+        "status": "possible",
+        "name": "ארתור קאהן",
+        "aliases": [
+          "Jacques Arthur Cahen"
+        ],
+        "life": "unknown",
+        "summary": "ברישומי הנישואים של רוזה ב־1909 ופליקס ב־1910 נרשם ארתור קאהן, סוחר מאטלברוק, כבן דוד. הגילים מתאימים לז׳אק ארתור שנולד שם ב־1872. לפי בלוך, אדם בשם זה נשא את פלורנטינה מאייר. במחקר על זיגמונד מאייר מוזכר גיסו ארתור קאהן. ייתכן שכך נוצר קשר המשפחה. זהות העד ותאריך הנישואים עדיין בבדיקה."
       },
       {
         "id": "asher",
@@ -816,10 +852,25 @@
         "summary": "ברשימת בלוך נרשמו נישואים עם גוטון גיטקה קאהן. הקשר עדיין בבדיקה."
       },
       {
+        "id": "ferdinandKann",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "name": "פרדיננד קאן",
+        "aliases": [
+          "Ferdinand Kann"
+        ],
+        "life": "unknown",
+        "summary": "בתחילת המלחמה למד בשווייץ. לפי תולדות אטלברוק הצליח לחבור להוריו ז׳אק ומתילדה בדרכם לאמריקה."
+      },
+      {
         "id": "ferdinandWolf",
         "published": true,
         "sources": [
-          "bloch-marx"
+          "bloch-marx",
+          "grosbous-union-1880"
         ],
         "status": "possible",
         "name": "פרדיננד וולף",
@@ -830,7 +881,7 @@
           }
         ],
         "life": "deceased",
-        "summary": "לפי רשימת בלוך, פרדיננד וולף וגוטו קאהן נישאו. פרטי הנישואים טרם אומתו."
+        "summary": "גוטו קאהן ופרדיננד וולף נישאו בגרוסבוס ב־11 במאי 1880. העד ישראל קאהן נרשם כאחיה של הכלה. הקשר המשפחתי לאסתר אשת דוד טעון אימות."
       },
       {
         "id": "fischer",
@@ -847,6 +898,22 @@
         "names": [],
         "life": "unknown",
         "summary": "לפי סימונה, פישר היה אביה של ליה ועבד עם ז׳אן סאלי קאהן בטורנו סברין. הוא הזמין את ז׳אן לחתונה שבה הכיר את מרגרטה. סימונה זיהתה את האירוע בתצלום כחתונה של פישר."
+      },
+      {
+        "id": "florentineMayer",
+        "published": true,
+        "sources": [
+          "bloch-marx",
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "name": "פלורנטינה מאייר",
+        "aliases": [
+          "Florentine Mayer"
+        ],
+        "born": "1881",
+        "life": "unknown",
+        "summary": "במחקר על זיגמונד היא מזוהה כאחותו הגדולה. ברונו בלוך רשם את פלורנטינה כבתם של ז׳נט ויעקב וכאשתו של ז׳אק ארתור קאהן. עדיין חסר רישום הנישואים."
       },
       {
         "id": "florette",
@@ -968,7 +1035,8 @@
         "published": true,
         "sources": [
           "grosbous-1851",
-          "bloch-marx"
+          "bloch-marx",
+          "grosbous-union-1880"
         ],
         "status": "possible",
         "name": "גוטו קאהן",
@@ -984,7 +1052,7 @@
         ],
         "born": "1851",
         "life": "deceased",
-        "summary": "בגרוסבוס נרשמה לידת גוטו קאהן במשפחת מרקס ואמלי. לפי בלוך, גוטו ופרדיננד וולף נישאו. הקשר לאסתר אשת דוד עדיין בבדיקה."
+        "summary": "גוטו קאהן ופרדיננד וולף נישאו בגרוסבוס ב־11 במאי 1880. העד ישראל קאהן נרשם כאחיה של הכלה. הקשר המשפחתי לאסתר אשת דוד טעון אימות."
       },
       {
         "id": "hanna",
@@ -1165,7 +1233,9 @@
         "published": true,
         "sources": [
           "grosbous-1839",
-          "bloch-marx"
+          "bloch-marx",
+          "grosbous-union-1876",
+          "grosbous-union-1880"
         ],
         "status": "possible",
         "name": "ישראל קאהן",
@@ -1177,7 +1247,7 @@
         ],
         "born": "1839",
         "life": "deceased",
-        "summary": "בגרוסבוס נרשמה לידת ישראל קאהן במשפחת מרקס ואמלי. לפי בלוך, ישראל ואפולוניה מאייר נישאו. הקשר לאסתר אשת דוד עדיין בבדיקה."
+        "summary": "ישראל קאהן ואפולוניה מאייר נישאו בגרוסבוס ב־22 ביוני 1876. הקשר המשפחתי לאסתר אשת דוד טעון אימות. בחתונת גוטו ב־1880 הופיע ישראל כעד וכאח הכלה."
       },
       {
         "id": "israelKahnSpouse",
@@ -1215,11 +1285,30 @@
         "summary": "בדף העד שמסר פרץ נרשם שם אביו של סמואל כיצחק. השם מופיע גם בכתב לטיני בצורתו איסאק."
       },
       {
+        "id": "jacquesKann",
+        "published": true,
+        "sources": [
+          "bloch-marx",
+          "ett-history",
+          "mayer-kann",
+          "rosaM",
+          "ett-jacob"
+        ],
+        "status": "possible",
+        "name": "ז׳אק קאן",
+        "aliases": [
+          "Jacques Kann"
+        ],
+        "life": "unknown",
+        "summary": "אחיה של סופי קאן ובעלה של מתילדה וולף. ייתכן שהוא העד שנרשם כבן דודה של רוזה בחתונתה ב־1909. אם הוא יעקב יליד 22 במרץ 1881, גילו אז היה 28, בעוד ברישום נראה 29."
+      },
+      {
         "id": "jacquesMayer",
         "published": true,
         "sources": [
           "bloch-marx",
-          "grosbous-witness"
+          "grosbous-witness",
+          "mayer-kann"
         ],
         "status": "possible",
         "name": "יעקב מאייר",
@@ -1230,7 +1319,7 @@
           }
         ],
         "life": "deceased",
-        "summary": "לפי רשימת בלוך, יעקב מאייר וז׳נט קאהן נישאו. בנישואיהם בגרוסבוס ב־1878 נזכרו ישראל ודוד."
+        "summary": "לפי רשימת בלוך, יעקב מאייר וז׳נט קאהן נישאו. בנישואיהם בגרוסבוס ב־1878 נזכרו ישראל ודוד. המחקר על זיגמונד מאייר מזהה שלושה ילדים של בני הזוג בוולדנץ, פלורנטינה, זיגמונד ואדלהייד. תאריך החתונה ומקומה זהים לאלה שבתעודה."
       },
       {
         "id": "jakobEichner",
@@ -1356,7 +1445,8 @@
         "sources": [
           "grosbous-1847",
           "bloch-marx",
-          "grosbous-witness"
+          "grosbous-witness",
+          "mayer-kann"
         ],
         "status": "possible",
         "name": "ז׳נט קאהן",
@@ -1368,7 +1458,7 @@
         ],
         "born": "1847",
         "life": "deceased",
-        "summary": "בגרוסבוס נרשמה לידת ז׳נט קאהן במשפחת מרקס ואמלי. לפי בלוך, ז׳נט ויעקב מאייר נישאו. הקשר לאסתר אשת דוד עדיין בבדיקה. דוד קאהן מאטלברוק נרשם כגיס הכלה בנישואיה בשנת 1878."
+        "summary": "בגרוסבוס נרשמה לידת ז׳נט קאהן במשפחת מרקס ואמלי. לפי בלוך, ז׳נט ויעקב מאייר נישאו. הקשר לאסתר אשת דוד עדיין בבדיקה. דוד קאהן מאטלברוק נרשם כגיס הכלה בנישואיה בשנת 1878. המחקר על זיגמונד מאייר מזהה שלושה ילדים של בני הזוג בוולדנץ, פלורנטינה, זיגמונד ואדלהייד. תאריך החתונה ומקומה זהים לאלה שבתעודה."
       },
       {
         "id": "joseph",
@@ -1410,6 +1500,21 @@
         "born": "≈1700",
         "life": "deceased",
         "summary": "ברונו בלוך מציב את יוסף ואדלה בראש רשימת הצאצאים. לפי סדר הדורות ייתכן שהיו הוריה של ברנדל. שנת 1700 היא אומדן, והקשר למשפחה עובר דרך כמה דורות שעדיין דורשים אימות."
+      },
+      {
+        "id": "julienKann",
+        "published": true,
+        "sources": [
+          "ett-history",
+          "bloch-marx"
+        ],
+        "status": "possible",
+        "name": "ז׳וליין ארנסט קאן",
+        "aliases": [
+          "Julien Ernest Kann"
+        ],
+        "life": "unknown",
+        "summary": "בנם של ז׳אק קאן ומתילדה וולף. מסעו עם הוריו מתואר בפרסום העירוני של אטלברוק."
       },
       {
         "id": "julius",
@@ -1710,6 +1815,21 @@
         "died": "≈1775",
         "life": "deceased",
         "summary": "לפי רשימת בלוך נולד במונצינגן בסביבות 1715 ונפטר במונטנאך בסביבות 1775. מינדל נרשמה בין צאצאיו. עדיין אין בידינו תעודה לקשר הזה."
+      },
+      {
+        "id": "mathildeWolf",
+        "published": true,
+        "sources": [
+          "bloch-marx",
+          "ett-history"
+        ],
+        "status": "possible",
+        "name": "מתילדה וולף",
+        "aliases": [
+          "Mathilde Wolf"
+        ],
+        "life": "unknown",
+        "summary": "מתילדה נזכרת בתולדות אטלברוק כאשת ז׳אק קאן וכאמם של ז׳וליין ופרדיננד. ברשימת בלוך היא בתם של גוטו קאהן ופרדיננד וולף. חסרה תעודה ישירה לשמות הוריה."
       },
       {
         "id": "maurice",
@@ -2398,7 +2518,9 @@
           "moritzBirth",
           "saarMarcel",
           "bloch-marx",
-          "bloch-feisse"
+          "bloch-feisse",
+          "mayer-kann",
+          "ett-history"
         ],
         "status": "possible",
         "name": "רוזה קאהן",
@@ -2411,7 +2533,7 @@
         "born": "1880",
         "died": "1954",
         "life": "deceased",
-        "summary": "רוזה קאהן נולדה באטלברוק לדוד ולאסתר ונישאה ליעקב אייכנר. פליקס קאהן היה עד בחתונתה והוגדר כאחיה. ספר הזיכרון של זארבריקן מפנה לאותה תעודת נישואים ומציין שנפטרה במולדת. בספר נמנים שלושה בנים ואחות בשם מלאני. ברשימות בלוך מופיעים רוזה אשת יעקב אייכנר ומוריס באותה משפחה. הזיהוי עם אחיה של רוזה עדיין בבדיקה."
+        "summary": "רוזה קאהן נולדה באטלברוק לדוד ולאסתר ונישאה ליעקב אייכנר. פליקס קאהן היה עד בחתונתה והוגדר כאחיה. ספר הזיכרון של זארבריקן מפנה לאותה תעודת נישואים ומציין שנפטרה במולדת. בספר נמנים שלושה בנים ואחות בשם מלאני. ברשימות בלוך מופיעים רוזה אשת יעקב אייכנר ומוריס באותה משפחה. הזיהוי עם אחיה של רוזה עדיין בבדיקה. ייתכן ששני בני הדודים העדים השתייכו למשפחה דרך נישואים. לפי בלוך, ארתור קאהן וז׳אק קאן נשאו את פלורנטינה מאייר ומתילדה וולף, בנותיהן של ז׳נט וגוטו בהתאמה. אם השתיים היו אחיות אסתר, בנותיהן היו בנות הדודות של רוזה. זיהוי העדים טרם הוכח."
       },
       {
         "id": "rosalie",
@@ -2770,6 +2892,22 @@
         "summary": "השם מופיע ברשימות בלוך בין ילדי דוד ואסתר. הזיהוי כאחד מעשרת האחים במשפחת מוריס עדיין בבדיקה."
       },
       {
+        "id": "sigmundMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "name": "זיגמונד מאייר",
+        "aliases": [
+          "Sigmund Mayer"
+        ],
+        "born": "1883",
+        "died": "1942",
+        "life": "deceased",
+        "summary": "נולד ב־10 בנובמבר 1883 בוולדנץ. הוא וסופי ניהלו חנות בעיירה. אחרי הפגיעה בביתם ובעסקם ב־1938 נמלטו לאטלברוק. זיגמונד נפטר שם ב־30 בינואר 1942. אין לזהותו עם זיגמונד קאהן."
+      },
+      {
         "id": "sima",
         "published": true,
         "sources": [
@@ -2887,6 +3025,22 @@
         "born": "1939",
         "life": "living",
         "summary": "לפי המשפחה, סימונה קאהן נולדה בטורנו סברין שברומניה. ליה, בתה של אליזבת, היא בת דודתה. בתיק ההגירה היא רשומה כבתם בת השנתיים של ז׳אן סאלי ומרגרטה קאהן. הוריה רשמו שהגיעו לנמל חיפה ב־27 במאי 1941. הכתובת שמסרו היא ריינס 5 בתל אביב, הרחוב שסימונה זכרה מילדותה. היא ושרגא גרו בתל אביב, אולי גם ברמת גן, ועברו לרמת השרון בסביבות 1978–1979. סימונה סיפרה שהיא ואמה שהו בבוקרשט ונסעו לטורקיה בעקבות אביה. לשני ההורים הונפקו אשרות באיסטנבול באפריל 1941, ובמאי תועדה כניסת המשפחה יחד לחיפה."
+      },
+      {
+        "id": "sophieKann",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "name": "סופי קאן",
+        "aliases": [
+          "Sophie Kann"
+        ],
+        "born": "1888",
+        "died": "1942",
+        "life": "deceased",
+        "summary": "ילידת אטלברוק, אשת זיגמונד מאייר. לאחר שנמלטו מגרמניה סייע להם אחיה ז׳אק. ב־23 באפריל 1942 גורשה לאיזביצה."
       },
       {
         "id": "tuvia",
@@ -3540,6 +3694,31 @@
         "note": "הקשר מוצע על סמך הרשימה של ברונו בלוך וטרם אומת בתעודה מקורית."
       },
       {
+        "id": "line-ferdinandWolf-mathildeWolf",
+        "published": true,
+        "sources": [
+          "bloch-marx"
+        ],
+        "status": "possible",
+        "from": "ferdinandWolf",
+        "to": "mathildeWolf",
+        "kind": "parent",
+        "note": "לפי ההזחה של שורה 1987 ברשימה. יש לאתר מסמך עם שמות ההורים."
+      },
+      {
+        "id": "line-florentineMayer-arthurCahen",
+        "published": true,
+        "sources": [
+          "bloch-marx",
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "from": "florentineMayer",
+        "to": "arthurCahen",
+        "kind": "partner",
+        "note": "לפי בלוך וגיסו של זיגמונד. טרם אומת שהבעל הוא העד."
+      },
+      {
         "id": "line-githke-felixCerf",
         "published": true,
         "sources": [
@@ -3555,13 +3734,26 @@
         "id": "line-gotto-ferdinandWolf",
         "published": true,
         "sources": [
+          "bloch-marx",
+          "grosbous-union-1880"
+        ],
+        "status": "documented",
+        "from": "gotto",
+        "to": "ferdinandWolf",
+        "kind": "partner",
+        "note": "גוטו קאהן ופרדיננד וולף נישאו בגרוסבוס ב־11 במאי 1880. העד ישראל קאהן נרשם כאחיה של הכלה."
+      },
+      {
+        "id": "line-gotto-mathildeWolf",
+        "published": true,
+        "sources": [
           "bloch-marx"
         ],
         "status": "possible",
         "from": "gotto",
-        "to": "ferdinandWolf",
-        "kind": "partner",
-        "note": "בני זוג לפי הרשימה של בלוך. זיהוי הענף המשפחתי עדיין בבדיקה."
+        "to": "mathildeWolf",
+        "kind": "parent",
+        "note": "לפי ההזחה של שורה 1987 ברשימה. יש לאתר מסמך עם שמות ההורים."
       },
       {
         "id": "line-isaacKahen-abrahamCahen",
@@ -3706,13 +3898,118 @@
         "id": "line-israelCahen-apollonia",
         "published": true,
         "sources": [
-          "bloch-marx"
+          "bloch-marx",
+          "grosbous-union-1876"
         ],
-        "status": "possible",
+        "status": "documented",
         "from": "israelCahen",
         "to": "apollonia",
         "kind": "partner",
-        "note": "בני זוג לפי הרשימה של בלוך. זיהוי הענף המשפחתי עדיין בבדיקה."
+        "note": "ישראל קאהן ואפולוניה מאייר נישאו בגרוסבוס ב־22 ביוני 1876."
+      },
+      {
+        "id": "line-jacquesKann-ferdinandKann",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "from": "jacquesKann",
+        "to": "ferdinandKann",
+        "kind": "parent",
+        "note": "לפי המאמר על יהודי אטלברוק, עמ׳ 29–30."
+      },
+      {
+        "id": "line-jacquesKann-julienKann",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "from": "jacquesKann",
+        "to": "julienKann",
+        "kind": "parent",
+        "note": "לפי המאמר על יהודי אטלברוק, עמ׳ 29–30."
+      },
+      {
+        "id": "line-jacquesKann-mathildeWolf",
+        "published": true,
+        "sources": [
+          "ett-history",
+          "bloch-marx"
+        ],
+        "status": "possible",
+        "from": "jacquesKann",
+        "to": "mathildeWolf",
+        "kind": "partner",
+        "note": "בני זוג לפי תולדות אטלברוק. זיהוי העד משוער."
+      },
+      {
+        "id": "line-jacquesMayer-adelheidMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness"
+        ],
+        "status": "possible",
+        "from": "jacquesMayer",
+        "to": "adelheidMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
+      },
+      {
+        "id": "line-jacquesMayer-florentineMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness",
+          "bloch-marx"
+        ],
+        "status": "possible",
+        "from": "jacquesMayer",
+        "to": "florentineMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
+      },
+      {
+        "id": "line-jacquesMayer-sigmundMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness"
+        ],
+        "status": "possible",
+        "from": "jacquesMayer",
+        "to": "sigmundMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
+      },
+      {
+        "id": "line-jeanette-adelheidMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness"
+        ],
+        "status": "possible",
+        "from": "jeanette",
+        "to": "adelheidMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
+      },
+      {
+        "id": "line-jeanette-florentineMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness",
+          "bloch-marx"
+        ],
+        "status": "possible",
+        "from": "jeanette",
+        "to": "florentineMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
       },
       {
         "id": "line-jeanette-jacquesMayer",
@@ -3726,6 +4023,19 @@
         "to": "jacquesMayer",
         "kind": "partner",
         "note": "בני זוג לפי הרשימה של בלוך. זיהוי הענף המשפחתי עדיין בבדיקה."
+      },
+      {
+        "id": "line-jeanette-sigmundMayer",
+        "published": true,
+        "sources": [
+          "mayer-kann",
+          "grosbous-witness"
+        ],
+        "status": "possible",
+        "from": "jeanette",
+        "to": "sigmundMayer",
+        "kind": "parent",
+        "note": "לפי המחקר על זיגמונד מאייר ומשפחתו. הזיקה לאסתר עדיין בבדיקה."
       },
       {
         "id": "line-josephLevy-adela",
@@ -3885,6 +4195,30 @@
         "to": "saraIsrael",
         "kind": "partner",
         "note": "בני זוג לפי הרשימה של בלוך. זיהוי הענף המשפחתי עדיין בבדיקה."
+      },
+      {
+        "id": "line-mathildeWolf-ferdinandKann",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "from": "mathildeWolf",
+        "to": "ferdinandKann",
+        "kind": "parent",
+        "note": "לפי המאמר על יהודי אטלברוק, עמ׳ 29–30."
+      },
+      {
+        "id": "line-mathildeWolf-julienKann",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "from": "mathildeWolf",
+        "to": "julienKann",
+        "kind": "parent",
+        "note": "לפי המאמר על יהודי אטלברוק, עמ׳ 29–30."
       },
       {
         "id": "line-mayerCahen-florette",
@@ -4203,6 +4537,30 @@
         "to": "raphaelKahn",
         "kind": "parent",
         "note": "הקשר מוצע על סמך הרשימה של ברונו בלוך וטרם אומת בתעודה מקורית."
+      },
+      {
+        "id": "line-sigmundMayer-sophieKann",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "from": "sigmundMayer",
+        "to": "sophieKann",
+        "kind": "partner",
+        "note": "לפי אתר ההנצחה של לוקסמבורג."
+      },
+      {
+        "id": "line-sophieKann-jacquesKann",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "from": "sophieKann",
+        "to": "jacquesKann",
+        "kind": "sibling",
+        "note": "לפי המחקר על זיגמונד וסופי."
       },
       {
         "id": "marcel-chana-1",
@@ -14304,6 +14662,61 @@
         ]
       },
       {
+        "id": "grosbous-union-1876",
+        "published": true,
+        "sources": [
+          "grosbous-union-1876"
+        ],
+        "status": "possible",
+        "people": [
+          "israelCahen",
+          "apollonia"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1876-06-22",
+          "normalized": {
+            "kind": "on",
+            "date": "1876-06-22"
+          }
+        },
+        "text": "ישראל קאהן ואפולוניה מאייר נישאו בגרוסבוס ב־22 ביוני 1876.",
+        "locations": [
+          {
+            "place": "grosbous",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "grosbous-union-1880",
+        "published": true,
+        "sources": [
+          "grosbous-union-1880"
+        ],
+        "status": "possible",
+        "people": [
+          "gotto",
+          "ferdinandWolf",
+          "israelCahen"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1880-05-11",
+          "normalized": {
+            "kind": "on",
+            "date": "1880-05-11"
+          }
+        },
+        "text": "גוטו קאהן ופרדיננד וולף נישאו בגרוסבוס ב־11 במאי 1880. העד ישראל קאהן נרשם כאחיה של הכלה.",
+        "locations": [
+          {
+            "place": "grosbous",
+            "role": "site"
+          }
+        ]
+      },
+      {
         "id": "grosbous-witness",
         "published": true,
         "sources": [
@@ -14728,6 +15141,29 @@
             "status": "documented"
           }
         ]
+      },
+      {
+        "id": "kann-journey",
+        "published": true,
+        "sources": [
+          "ett-history"
+        ],
+        "status": "possible",
+        "people": [
+          "jacquesKann",
+          "mathildeWolf",
+          "julienKann",
+          "ferdinandKann"
+        ],
+        "kind": "migration",
+        "when": {
+          "original": "1940-11-07",
+          "normalized": {
+            "kind": "on",
+            "date": "1940-11-07"
+          }
+        },
+        "text": "הפרסום העירוני מונה את ז׳אק, מתילדה וז׳וליין בקבוצה שיצאה ב־7 בנובמבר 1940. פרדיננד חבר להוריו בנפרד. המשפחה עברה דרך מרסיי, קזבלנקה וקובה עד ניו יורק. התאריך מתייחס ליציאה בלבד."
       },
       {
         "id": "lebenau-march",
@@ -15563,6 +15999,27 @@
             "status": "reported"
           }
         ]
+      },
+      {
+        "id": "mayer-kann-wedding",
+        "published": true,
+        "sources": [
+          "mayer-kann"
+        ],
+        "status": "possible",
+        "people": [
+          "sigmundMayer",
+          "sophieKann"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1914-01-23",
+          "normalized": {
+            "kind": "on",
+            "date": "1914-01-23"
+          }
+        },
+        "text": "זיגמונד מאייר וסופי קאן נישאו במילהיים שעל המוזל."
       },
       {
         "id": "melanie-moise",
@@ -17003,7 +17460,9 @@
           "estera",
           "felix",
           "rosa",
-          "jakobEichner"
+          "jakobEichner",
+          "arthurCahen",
+          "jacquesKann"
         ],
         "events": [
           "ev184"
@@ -17291,7 +17750,8 @@
           "david",
           "estera",
           "felix",
-          "rosa"
+          "rosa",
+          "arthurCahen"
         ],
         "events": [
           "ev180"
@@ -19825,6 +20285,43 @@
         "kind": "document"
       },
       {
+        "id": "grosbous-union-1876",
+        "published": true,
+        "sources": [
+          "grosbous-union-1876"
+        ],
+        "sha256": "3570ee0acadb9a22f93ae4cf52cce504b753bc6bf1b8726070ab471e7ccc6a23",
+        "filename": "original.pdf",
+        "caption": "ישראל קאהן ואפולוניה מאייר נישאו בגרוסבוס ב־22 ביוני 1876.",
+        "people": [
+          "israelCahen",
+          "apollonia"
+        ],
+        "events": [
+          "grosbous-union-1876"
+        ],
+        "kind": "pdf"
+      },
+      {
+        "id": "grosbous-union-1880",
+        "published": true,
+        "sources": [
+          "grosbous-union-1880"
+        ],
+        "sha256": "ce4e4e7857c7624d668d2fb433447354da33999834eae5f45980a7217df64d91",
+        "filename": "original.pdf",
+        "caption": "גוטו קאהן ופרדיננד וולף נישאו בגרוסבוס ב־11 במאי 1880. העד ישראל קאהן נרשם כאחיה של הכלה.",
+        "people": [
+          "gotto",
+          "ferdinandWolf",
+          "israelCahen"
+        ],
+        "events": [
+          "grosbous-union-1880"
+        ],
+        "kind": "pdf"
+      },
+      {
         "id": "household-1808",
         "published": true,
         "sources": [
@@ -20169,7 +20666,7 @@
         "id": "bloch-marx",
         "published": true,
         "title": "ברונו בלוך · משפחת מרקס · הורדת קטעים בטבלת CSV",
-        "citation": "Bruno Bloch · 3-marx.xls · liste · תאים נבחרים משורות 12–15, 118–122, 1099–1103, 1105–1830, 1831–1986. שתי הרשימות נערכו בידי אותו חוקר. ההזחה מציעה קשרי משפחה שעדיין דורשים אימות בתעודות.",
+        "citation": "Bruno Bloch · 3-marx.xls · liste · תאים נבחרים בלבד. בשורות 1984–1988 מופיעות ז׳נט וגוטו, בנותיהן ובני זוגן. שתי הרשימות נערכו בידי אותו חוקר. השיוך מבוסס על סדר השורות וההזחה.",
         "url": "https://www.idogoldberg.com/tree/excerpts/marx.csv"
       },
       {
@@ -20369,6 +20866,27 @@
         "url": "https://archives.services-publics.lu/viewer/descriptions/705342/56860?objectType=DisseminationURL"
       },
       {
+        "id": "ett-arthur",
+        "published": true,
+        "title": "לידת ז׳אק ארתור קאהן · אטלברוק 1872",
+        "citation": "סריקה 3, רישום 8. הגיל מתאים לעד בשתי החתונות. הזיהוי משוער.",
+        "url": "https://archives.services-publics.lu/viewer/descriptions/705320/56838?objectType=DisseminationURL"
+      },
+      {
+        "id": "ett-history",
+        "published": true,
+        "title": "יהודי אטלברוק · מסע משפחת קאן דרך קובה",
+        "citation": "De Reider 26, יולי 2000, עמ׳ 29–30, סריקות 31–32, בסוף הטור הימני ובהמשך בראש הטור השמאלי.",
+        "url": "https://ettelbruck.lu/citoyen/wp-content/uploads/sites/2/2020/06/Reider_26_Ettelbruck.pdf#page=31"
+      },
+      {
+        "id": "ett-jacob",
+        "published": true,
+        "title": "לידת יעקב קאן · אטלברוק 1881",
+        "citation": "סריקה 272, רישום 26. ברנרד קאן ומארי מאייר. שם ההורים מתאים למחקר על סופי. קיים פער של שנה בגיל העד.",
+        "url": "https://archives.services-publics.lu/viewer/descriptions/705320/56838?objectType=DisseminationURL"
+      },
+      {
         "id": "ettGuide",
         "published": true,
         "title": "הארכיון הלאומי בלוקסמבורג · פנקסי אטלברוק",
@@ -20492,6 +21010,20 @@
         "title": "מפתחות הלידות של גרוסבוס",
         "citation": "שבע לידות שנמצאו בשנים 1838–1851. רישומי 1838, 1839, 1841, 1843, 1845, 1847 ו־1851. התאמת המשפחה לעץ שראה גדי אינה מוכחת.",
         "url": "https://archives.services-publics.lu/viewer/descriptions/705433/56945?objectType=DisseminationURL"
+      },
+      {
+        "id": "grosbous-union-1876",
+        "published": true,
+        "title": "גרוסבוס · נישואים 1876 · תעודה 5",
+        "citation": "CT-02-02-00675, סריקה 25.",
+        "url": "https://archives.services-publics.lu/viewer/descriptions/705439/56951?objectType=DisseminationURL"
+      },
+      {
+        "id": "grosbous-union-1880",
+        "published": true,
+        "title": "גרוסבוס · נישואים 1880 · תעודה 3",
+        "citation": "CT-02-02-00675, סריקה 53.",
+        "url": "https://archives.services-publics.lu/viewer/descriptions/705439/56951?objectType=DisseminationURL"
       },
       {
         "id": "grosbous-witness",
@@ -20738,6 +21270,13 @@
         "published": true,
         "title": "חברה קדישא חיפה · רישום 52605 על שם מקס כהן",
         "url": "https://kdh.org.il/niftarim-murchav-serch/search-results-deceased-murchav/grave-info-murchav/?deceased=52605"
+      },
+      {
+        "id": "mayer-kann",
+        "published": true,
+        "title": "זיגמונד מאייר וסופי קאן · אתר ההנצחה של לוקסמבורג",
+        "citation": "Wolfgang Schmitt-Koelzer, Sigmund Mayer and Sophie Kann. המחקר מציין את הוריו ואחיותיו של זיגמונד, את אחיה של סופי ואת גיסו של זיגמונד, ארתור קאהן.",
+        "url": "https://memorialshoah.lu/en/story/0087-mayer-kann"
       },
       {
         "id": "medT",
@@ -21432,10 +21971,24 @@
         "url": "https://gedenkbuch.saarbruecken.de/gedenkbuch/personen_detailseite/person-14903"
       },
       {
+        "id": "satmar-copies",
+        "published": true,
+        "title": "האגודה הגנאלוגית של טרנסילבניה · פער בעותקי הפנקסים",
+        "citation": "פריט 1029. בתשובה מ־1 בינואר 2027 נמסר שרישומי לידה לשנים 1882–1886 חסרים בעותקים שבידי האגודה. אין בכך מסקנה לגבי פנקסי ארכיון המדינה.",
+        "url": "http://erdelygen.uw.hu/forrasok.php"
+      },
+      {
         "id": "satuBirths",
         "published": true,
         "title": "ארכיון רומניה · פנקס לידות יהודי בסאטו מארה, 1351",
         "url": "https://descopera.arhivelenationale.ro/cota/?cid=9760486"
+      },
+      {
+        "id": "satuDistrict",
+        "published": true,
+        "title": "סאטו מארה והסביבה · פנקס 1352",
+        "citation": "תיאור קטלוגי בלבד. יש לבדוק את הכיסוי בפועל.",
+        "url": "https://descopera.arhivelenationale.ro/cota/?cid=9760487"
       },
       {
         "id": "satuHistory",
@@ -23316,6 +23869,8 @@
     "grosbous-1847",
     "grosbous-1851",
     "grosbous-signatures",
+    "grosbous-union-1876",
+    "grosbous-union-1880",
     "household-1808",
     "prerau1900",
     "table-cahen-house",
